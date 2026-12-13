@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "description": "Learn the fundamentals of React, reusable components, props, and state by building your first interactive application.",
+    "category": "Technology",
+    "author": "Gayatri",
+    "date": "2026-12-01",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee"
+  },
+  {
+    "id": 2,
+    "title": "The Future of Artificial Intelligence",
+    "description": "Explore how artificial intelligence is changing software development, education, healthcare, and everyday life.",
+    "category": "AI",
+    "author": "Ishwari",
+    "date": "2026-12-03",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995"
+  },
+  {
+    "id": 3,
+    "title": "Mastering CSS Flexbox",
+    "description": "Create flexible, modern, and responsive layouts with practical CSS Flexbox techniques.",
+    "category": "Design",
+    "author": "Snehal",
+    "date": "2026-12-05",
+    "image": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2"
+  },
+  {
+    "id": 4,
+    "title": "JavaScript for Beginners",
+    "description": "Understand variables, functions, arrays, objects, and the core concepts behind JavaScript.",
+    "category": "Programming",
+    "author": "Kishori",
+    "date": "2026-12-07",
+    "image": "https://images.unsplash.com/photo-1579468392786-2d4b8c6b3f7a"
+  },
+  {
+    "id": 5,
+    "title": "A Beginner's Guide to Machine Learning",
+    "description": "Discover how machine learning models learn from data and solve real-world problems.",
+    "category": "AI",
+    "author": "Gayatri",
+    "date": "2026-12-08",
+    "image": "https://images.unsplash.com/photo-1555952494-32bacf7f4f9a"
+  },
+  {
+    "id": 6,
+    "title": "Building Accessible Websites",
+    "description": "Learn practical accessibility principles that make websites usable by more people.",
+    "category": "Design",
+    "author": "Ishwari",
+    "date": "2026-12-09",
+    "image": "https://images.unsplash.com/photo-1484417894907-623942c8ee29"
+  },
+  {
+    "id": 7,
+    "title": "Understanding APIs in Web Development",
+    "description": "Learn how frontend applications communicate with backend services using APIs.",
+    "category": "Technology",
+    "author": "Snehal",
+    "date": "2026-12-10",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31"
+  },
+  {
+    "id": 8,
+    "title": "Data Structures and Algorithms Roadmap",
+    "description": "A practical roadmap to improve problem-solving skills with essential DSA topics.",
+    "category": "Programming",
+    "author": "Kishori",
+    "date": "2026-12-11",
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4"
+  },
+  {
+    "id": 9,
+    "title": "How to Prepare for Tech Interviews",
+    "description": "Prepare for technical interviews with tips for coding rounds, communication, and projects.",
+    "category": "Career",
+    "author": "Gayatri",
+    "date": "2026-12-12",
+    "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902"
+  },
+  {
+    "id": 10,
+    "title": "UI Design Trends to Watch",
+    "description": "Explore visual design trends including minimal interfaces, thoughtful typography, and motion.",
+    "category": "Design",
+    "author": "Ishwari",
+    "date": "2026-12-13",
+    "image": "https://images.unsplash.com/photo-1559028012-481c04fa702d"
+  },
+  {
+    "id": 11,
+    "title": "Prompt Engineering Basics",
+    "description": "Learn to write clear prompts and give AI systems useful context for better results.",
+    "category": "AI",
+    "author": "Snehal",
+    "date": "2026-12-14",
+    "image": "https://images.unsplash.com/photo-1676299081847-824916de030a"
+  },
+  {
+    "id": 12,
+    "title": "Git and GitHub for Developers",
+    "description": "Understand version control, repositories, branches, and collaboration workflows.",
+    "category": "Programming",
+    "author": "Kishori",
+    "date": "2026-12-15",
+    "image": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb"
+  }
+]
