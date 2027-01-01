@@ -1,4 +1,5 @@
-
+//npm run dev
+//database stored in mongo atlas-guddu kulkarni
 require("dotenv").config();
 
 const express = require("express");
